@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: theme('fontFamily.sans');
+    color: theme('colors.fg.DEFAULT');
+    background: theme('colors.bg.DEFAULT');
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: visible;
+  }
+  body {
+    margin: 0;
+    font-size: theme('fontSize.base');
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+  ::selection {
+    background: theme('colors.brand.200');
+    color: theme('colors.stone.900');
+  }
+}
